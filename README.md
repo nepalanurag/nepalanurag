@@ -1,37 +1,33 @@
-# Hi, I'm Anurag
+# Anurag Nepal
 
-I finished my M.S. in Statistical Data Science at San Francisco State University in May 2026. I work on machine learning for medical diagnostics and on statistics in the age of AI, and I build things on the side.
+**M.S. Statistical Data Science (SFSU, May 2026, 4.0 GPA, Distinguished Graduate). Biostatistics, High-Dimensional Inference, Product Experimentation & ML Systems.**
 
-## Medical diagnostics
+Research Collaborator, Dept. of Mathematics, SFSU (Jun 2026 – Present) — extending my M.S. thesis work on permutation-assisted group lasso to TCGA-BRCA real data for publication.
 
-Each of these has a demo that runs in the browser.
+[Portfolio](https://anurag-nepal-portfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/anurag-nepal-1587a4191) · [Email](mailto:nepalanurag72@gmail.com)
 
-- [Malaria cell classifier](https://github.com/nepalanurag/Detection-of-Malaria-Using-CNN) — CNN on blood smear images. 93.2% accuracy, AUC 0.958. [Live demo](https://malaria-cnn-web.vercel.app)
-- [COVID CT infection mapping](https://github.com/nepalanurag/Biomedical-Imaging-Analysis) — segmentation and quantification of COVID lung infection in CT scans. [Live demo](https://covid-ct-web.vercel.app)
-- [ECG heartbeat classifier](https://github.com/nepalanurag/ECG-Classification) — arrhythmia classification at 98.8% accuracy on the shipped split, 87% under strict patient-grouped cross-validation. [Live demo](https://ecg-classification-web.vercel.app)
+## Featured Projects
 
-## Statistics meets AI
+### Biostatistics & Clinical ML
 
-- [LLM annotator reliability](https://github.com/nepalanurag/llm-annotator-reliability) — can an LLM replace human annotators? 248 abstracts, 96.0% accuracy, kappa 0.946.
-- [RAG evaluation lab](https://github.com/nepalanurag/rag-eval-lab) — what actually moves RAG answer quality. Honest null result: no factor reached significance.
-- [Synthetic data tradeoffs](https://github.com/nepalanurag/synthetic-data-tradeoffs) — fidelity, utility, and privacy of synthetic tabular data.
-- [Double machine learning](https://github.com/nepalanurag/causal-double-ml) — causal effect estimation on 401(k) data against a known simulated truth.
+| Project | What it does | Live demo |
+|---|---|---|
+| [thesis-findings](https://github.com/nepalanurag/thesis-findings) (+ [permgrouplasso](https://github.com/nepalanurag/thesis-findings/tree/main/permgrouplasso)) | Permutation-assisted group lasso for multi-omic feature selection on TCGA-BRCA (n=737): held-out AUC **0.948**, 120.8 features selected on average, Jaccard stability **0.707**. First-author manuscript in preparation: "Stable Multi-Omic Feature Selection via Permutation-Assisted Group Lasso" (with Dr. Tao He). | [Results site](https://anurag-thesis.vercel.app) |
+| [tcga-survival-service](https://github.com/nepalanurag/tcga-survival-service) | TCGA-BRCA survival prediction service (FastAPI + R): Cox PH on clinical covariates, held-out C-index **0.791**, served with conditional-IPCW conformal lower predictive bounds. Honest null: the gene signature adds nothing over clinical covariates (Delta C-index **-0.0051**). | [Live service](https://tcga-survival-service.vercel.app) |
+| [ppict](https://github.com/nepalanurag/ppict) | Prediction-powered covariate adjustment for randomized clinical trials: tuned estimator held Type I error at alpha = 0.05 across 8 scenarios (400 Monte Carlo replicates each), with **28.3% variance reduction** in the good-score scenario. | [Live demo](https://nepalanurag.github.io/ppict/) |
 
-## Thesis
+### Data Systems, Product DS & AI Evaluation
 
-- [Permutation-assisted group lasso](https://github.com/nepalanurag/thesis-findings) — feature selection for multi-modal data: every feature has to beat its own permuted decoys to get selected. Validated on TCGA breast cancer data with selection stability Jaccard 0.680 and AUC 0.948. The repo includes the simulation engine under `code/`. [Results site](https://anurag-thesis.vercel.app)
+| Project | What it does | Live demo |
+|---|---|---|
+| [olist-warehouse-retention](https://github.com/nepalanurag/olist-warehouse-retention) | dbt + DuckDB star-schema warehouse over **99,441** Olist orders (36 data tests, enforced contracts, CI): cohort retention in SQL found only 3.12% of 96,096 customers ever reordered; month-1 retention 0.48%. | [Tableau dashboard](https://public.tableau.com/app/profile/anurag.nepal/viz/OlistCustomersAlmostNeverComeBackCohortRetentiondbtDuckDBwarehouse/Dashboard1) |
+| [causal-email-marketing](https://github.com/nepalanurag/causal-email-marketing) | Cross-fitted double ML on the Hillstrom randomized email experiment (64,000 customers), validated against the ITT benchmark: **+0.50pp conversion** (95% CI 0.35 to 0.64), **+$0.60 spend**; +4.96 conversions and +$597 revenue per 1,000 emailed. | — |
+| [kalshi-backtest-lab](https://github.com/nepalanurag/kalshi-backtest-lab) | Market data pipeline and statistically rigorous backtesting of Kalshi BTC prediction-market strategies: **130M trades across 6,400 markets**, exported to BigQuery; DSR-validated signals with zero lookahead bias. | — |
 
-## Things I build
+## Publication
 
-- [TuneGrab](https://github.com/nepalanurag/tunegrab) — free offline music player for Android.
-- [TruePDF](https://github.com/nepalanurag/truepdf) — 39 free browser tools that never upload your files.
+Nalini, N., Nepal, A., Rijal, A., Dhakal, B., Kandel, S. (2024). Detection of Malaria in Blood Cells Using Convolution Neural Network. ERCICA 2023, Lecture Notes in Electrical Engineering, vol 1104. Springer. DOI: [10.1007/978-981-99-7622-5_19](https://doi.org/10.1007/978-981-99-7622-5_19) (corresponding author).
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=r,python,kotlin,pytorch,javascript,html,css,git,vercel&theme=light&perline=9" alt="Languages and tools I use"/>
-
-## Elsewhere
-
-- Portfolio: [anurag-nepal-portfolio.vercel.app](https://anurag-nepal-portfolio.vercel.app/)
-
-<img src="https://github-readme-stats.vercel.app/api?username=nepalanurag&show_icons=true&hide_border=true&theme=default" height="150" alt="GitHub stats"/>
+Python (PyTorch, TensorFlow, scikit-learn, FastAPI) · R (ggplot2) · SQL, dbt, DuckDB · Causal inference (double ML, AIPW) · Conformal prediction · Prediction-powered inference · LLM evaluation · Survival analysis (Cox PH)
